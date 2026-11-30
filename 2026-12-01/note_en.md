@@ -49,9 +49,9 @@
 
 > This verse is quoted from Isaiah 49:8, where the LORD sends His "great Servant" to set the prisoners free and bring the exiles home. This promise of God has been fulfilled in Christ; "now" is the age of grace. [1]
 
-By quoting this, Paul wants to give the Corinthians a sense of urgency: God's day of salvation will not last forever [2]. It ties back to verse 1, "not to receive the grace of God in vain": to receive the favor of God yet hinder the work of grace in one's life is to receive it in vain [2].
+By quoting this, Paul puts the weight on the two "now"s: God's day of salvation will not last forever, and grace must not be received in vain [2].
 
-So the key word is "now": grace has already come, and the time to respond to it is now.
+So Paul himself gave no offense in anything and commended himself as a minister of God in all kinds of hardship (vv. 3–10), so that no one would miss this grace because of him [2].
 
 ---
 
