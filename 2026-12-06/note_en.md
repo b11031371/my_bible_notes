@@ -55,9 +55,9 @@ Paul was handling a "lavish gift" (v. 20), so he had a brother "chosen by the ch
 
 ## IV. Reflection Question
 
-If your class asked you to keep the class fund, besides not spending it on yourself, what else would you do so that the money stays honorable in the sight of everyone else?
+If people entrusted you with managing a sum of donated money, what would you do so that everyone could feel at ease?
 
-Paul handled a lavish gift by one rule: "providing honorable things, not only in the sight of the Lord, but also in the sight of men" (v. 21) [2].
+Paul did not handle this gift alone: he had Titus go, together with a brother chosen by the churches and another brother proven diligent many times (vv. 18–22), so that no one could blame them over such a large gift (v. 20); his principle was that honorable things should be done not only before the Lord, but also plainly before people (v. 21) [2].
 
 ---
 
