@@ -51,9 +51,9 @@ In verse 4 Paul says some Macedonians may come with him, so in verse 5 he has th
 
 ## IV. Reflection Question
 
-If your class is collecting money for a sick classmate and everyone keeps checking how much the others are giving, how would you decide how much to give?
+When you want to give but feel reluctant, what difference would it make if you prepared ahead of time?
 
-Paul had the brethren go ahead and prepare the gift before he arrived, so that it would be "a matter of generosity and not … a grudging obligation" (v. 5) [2]; what God wants is for each one to "give as he purposes in his heart," because "God loves a cheerful giver" (v. 7).
+Paul had the brethren go ahead so that the Corinthians would have their gift ready before he arrived (v. 5); a year earlier they already had a willing heart, and now the money needed to catch up [1]. With both the heart and the gift prepared, giving can be "as he purposes in his heart," not grudgingly or of necessity (v. 7).
 
 ---
 
