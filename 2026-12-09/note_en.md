@@ -41,32 +41,36 @@
 
 ## III. Passage Analysis
 
-### Paul Refuses His Opponents' Weapons
+### "Though We Walk in the Flesh, We Do Not War According to the Flesh"
 
-> The carnal weapons Paul refuses were not material weapons such as swords and spears. The carnal weapons he renounced were the manipulative and deceitful ways his opponents used. Paul would not defend his apostolic credentials with carnal weapons others used. [1]
+> "Though we walk in the flesh" means living as a person in a body of flesh and blood, naturally living and acting as ordinary people do. The next phrase, "we do not war according to the flesh," means not handling the things of God by the means or methods of fleshly, worldly people. [1]
 
-In verse 2 some accuse Paul of walking "according to the flesh," and the "weapons" of verses 3–4 are his answer to that charge. In this commentator's reading, what Paul sets aside is his opponents' toolkit of manipulation and deceit.
+In verse 2, some think of Paul "as if we walked according to the flesh"; yet those carnal weapons, manipulation and deceit, were exactly what his opponents themselves were using [2].
+
+So Paul does not use these weapons, not even to defend himself.
 
 ---
 
-### Where "Weak" and "Contemptible" Came From
+### "Bringing Every Thought into Captivity to the Obedience of Christ"
 
-> "Bodily presence weak, speech contemptible" was most likely a slander from Paul's opponents. When Paul preached the gospel in Corinth he was frank and direct, without polished wording (compare 1 Cor. 2:1–5), unlike the traveling debaters and philosophers of his day. [2]
+> "Warfare" refers to the work of preaching. This is a spiritual warfare, and the "strongholds" to be pulled down in it are the things within people's hearts that hinder them from knowing God, including the plausible but false teachings of false teachers, and human pride. [1]
 
-The remark in verse 10 came from people in Corinth, which is why Paul first asks in verse 7, "Do you look at things according to the outward appearance?" The commentary links the remark to how Paul preached in Corinth (see 1 Cor. 2:1–5). On that reading, the people Paul was being compared to were the traveling debaters of his day.
+In Corinth, this stronghold stood in the believers' own hearts [2]: they looked at things "according to the outward appearance" and looked down on Paul for his presence and his speech (vv. 7, 10).
+
+So what Paul fights to win back in this battle is the minds of the Corinthian believers themselves, bringing them into obedience to Christ (vv. 5–6).
 
 ---
 
 ## IV. Reflection Question
 
-When you decide whether to listen to someone, what do you look at first? If that person looks unimpressive and doesn't speak smoothly, how would you see them?
+What thoughts often stand in your heart and make it hard for you to listen to what others say?
 
-Paul asks the Corinthians, "Do you look at things according to the outward appearance?" He stands on one thing: "just as he is Christ's, even so we are Christ's," and the authority the Lord gave him is for their edification (vv. 7–8).
+Paul wrote to urge the Corinthians, yet he was taken as trying to "terrify" them by his letters, and in person he was dismissed as "weak" in presence with "contemptible" speech (vv. 9–10); what blocked them were the strongholds in their own hearts. We can stop these thoughts and bring them "into captivity to the obedience of Christ" (v. 5) [2].
 
 ---
 
 ## References
 
-[1] Enduring Word, David Guzik, "2 Corinthians 10 – How to Judge an Apostle," https://enduringword.com/bible-commentary/2-corinthians-10/
+[1] Chinese Christian Bible Study Resources (ccbiblestudy.org), "2 Corinthians Chapter 10 Gleanings," citing Chen Zhongdao's *Lectures on the New Testament Epistles* and the *Chi Dao Study Bible Commentary*, https://www.ccbiblestudy.org/New%20Testament/47%202Cor/47GT10.htm
 
-[2] Chinese Christian Bible Study Resources (ccbiblestudy.org), "2 Corinthians Chapter 10 Gleanings," citing the *Chi Dao Study Bible Commentary*, https://www.ccbiblestudy.org/New%20Testament/47%202Cor/47GT10.htm
+[2] Enduring Word, David Guzik, "2 Corinthians 10 – How to Judge an Apostle," https://enduringword.com/bible-commentary/2-corinthians-10/
