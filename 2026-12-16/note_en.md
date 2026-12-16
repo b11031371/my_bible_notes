@@ -5,7 +5,7 @@
 
 ## I. Today's Reading
 
-**NKJV:** 2 Corinthians 13:1-13
+**NKJV:** 2 Corinthians 13:1-14
 
 **1** This will be the third time I am coming to you. “By the mouth of two or three witnesses every word shall be established.”
 
@@ -33,13 +33,15 @@
 
 **13** All the saints greet you.
 
+**14** The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Spirit be with you all. Amen.
+
 ---
 
 ## II. Key Summary
 
 - Paul says this will be the third time he is coming to the Corinthians: "By the mouth of two or three witnesses every word shall be established." Since they seek a proof of Christ speaking in him, he will not spare those who have sinned before, or the rest, if he comes again (vv. 1–4).
 - Paul tells them to examine themselves as to whether they are in the faith and to test themselves. He prays that they do no evil, even though he and his companions may seem disqualified (vv. 5–8).
-- Paul prays that they may be made complete, so he writes while absent, lest when present he should use sharpness according to the authority the Lord gave him for edification. He closes by urging them to become complete, be of one mind, and live in peace (vv. 9–13).
+- Paul prays that they may be made complete, so he writes while absent, lest when present he should use sharpness according to the authority the Lord gave him for edification. He closes by urging them to become complete, be of one mind, and live in peace, and ends with "The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Spirit be with you all" (vv. 9–14).
 
 ---
 
