@@ -55,13 +55,13 @@ Land grabbed by oppression ends up with no one to pass it on to.
 
 ---
 
-### Hearing Only Half of "God Is Love"
+### Wine and Drink: A Lie That Sounds Like Blessing
 
-> The false prophets may have built their theology on Exodus 34:6, stressing only God's love. … It is only half true (see Exod. 34:7). The whole truth is: God will keep the promises He made to Israel in His covenant, and His words do indeed do good, but only to him who walks uprightly. [2]
+> "Wine and strong drink" represent God's blessing. This verse may mean that false prophets, to get wine to drink, gave the people messages that suited their tastes; or that false prophets deceived the people so that, as if drunk, they did not know how deep their sin was. [2]
 
-In verse 7, "Is the Spirit of the LORD restricted?" is what the people said to brush off the prophet (the commentary links it to Exod. 34:6–7, where God's mercy and His refusal to clear the guilty appear side by side).
+In verse 10 the LORD has just said, "this is not your rest," and that it will destroy "with utter destruction"; yet in verse 11 this man "speak[s] a lie," promising to prophesy "of wine and drink."
 
-The LORD's answer is plain: His words "do good to him who walks uprightly."
+The one who talks about pleasant blessings and leaves out sin is the one who "would be the prattler of this people."
 
 ---
 
@@ -69,7 +69,7 @@ The LORD's answer is plain: His words "do good to him who walks uprightly."
 
 When someone points out something you did wrong, how do you usually respond? Do you ever want to tell them, "Stop talking"?
 
-People in Micah's day told the prophets, "Do not prattle" (v. 6), yet welcomed a man who promised "wine and drink" (v. 11); but the LORD says His words "do good to him who walks uprightly" (v. 7) [2].
+People in Micah's day told the prophets, "Do not prattle" (v. 6), yet a man who promised "wine and drink" would be this people's prophet; it sounds like God's blessing, but the passage calls it plainly "a lie" (v. 11) [2].
 
 ---
 
@@ -77,4 +77,4 @@ People in Micah's day told the prophets, "Do not prattle" (v. 6), yet welcomed a
 
 [1] 華人基督徒查經資料網站 (ccbiblestudy.org), *Old Testament Bible Background Commentary* (Micah 2 notes), https://www.ccbiblestudy.org/Old%20Testament/33Micah/33GT02.htm
 
-[2] 華人基督徒查經資料網站 (ccbiblestudy.org), *Tyndale Old Testament Commentaries* (Micah 2 notes), https://www.ccbiblestudy.org/Old%20Testament/33Micah/33GT02.htm
+[2] 華人基督徒查經資料網站 (ccbiblestudy.org), *Chain Reference Bible Commentary* (串珠聖經註釋, Micah 2 notes), https://www.ccbiblestudy.org/Old%20Testament/33Micah/33GT02.htm
