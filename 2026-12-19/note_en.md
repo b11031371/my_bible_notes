@@ -57,11 +57,13 @@ Land grabbed by oppression ends up with no one to pass it on to.
 
 ### Wine and Drink: A Lie That Sounds Like Blessing
 
-> "Wine and strong drink" represent God's blessing. This verse may mean that false prophets, to get wine to drink, gave the people messages that suited their tastes; or that false prophets deceived the people so that, as if drunk, they did not know how deep their sin was. [2]
+> They have no message at all, only lies they make up. As long as someone supplies them with wine to drink, they will prophesy according to the crowd's interests, wholly pleasing people and catering to what they want to hear. Another interpretation is that, to please people, the prophet speaks only in optimistic terms of how God satisfies people with material abundance: wine and strong drink, plentiful harvests, sweet wine dripping everywhere. That kind of message would surely be well received too. [2]
 
-In verse 10 the LORD has just said, "this is not your rest," and that it will destroy "with utter destruction"; yet in verse 11 this man "speak[s] a lie," promising to prophesy "of wine and drink."
+"Wine and strong drink" represent God's blessing [3]. Whichever reading is taken, this man is promising good times of plenty; but in verse 10 the LORD has just said, "this is not your rest," and that it will destroy "with utter destruction," so verse 11 calls his words plainly "a lie."
 
-The one who talks about pleasant blessings and leaves out sin is the one who "would be the prattler of this people."
+The role of Israel's prophets was to give counsel and warning when the people broke the covenant's obligations (Jer. 28:8–9 also notes that people were cautious of prophets who prophesied peace) [1]. In verse 6 the people tell the true prophets, "Do not prattle," yet in verse 11 the man who only talks about good things "would be the prattler of this people."
+
+Their test for a prophet had become whose words sounded nice.
 
 ---
 
@@ -69,7 +71,7 @@ The one who talks about pleasant blessings and leaves out sin is the one who "wo
 
 When someone points out something you did wrong, how do you usually respond? Do you ever want to tell them, "Stop talking"?
 
-People in Micah's day told the prophets, "Do not prattle" (v. 6), yet a man who promised "wine and drink" would be this people's prophet; it sounds like God's blessing, but the passage calls it plainly "a lie" (v. 11) [2].
+People in Micah's day told the prophets, "Do not prattle" (v. 6), yet a man who promised "wine and drink" would be this people's prophet; it sounds like God's blessing, but the passage calls it plainly "a lie" (v. 11) [3].
 
 ---
 
@@ -77,4 +79,6 @@ People in Micah's day told the prophets, "Do not prattle" (v. 6), yet a man who 
 
 [1] 華人基督徒查經資料網站 (ccbiblestudy.org), *Old Testament Bible Background Commentary* (Micah 2 notes), https://www.ccbiblestudy.org/Old%20Testament/33Micah/33GT02.htm
 
-[2] 華人基督徒查經資料網站 (ccbiblestudy.org), *Chain Reference Bible Commentary* (串珠聖經註釋, Micah 2 notes), https://www.ccbiblestudy.org/Old%20Testament/33Micah/33GT02.htm
+[2] 華人基督徒查經資料網站 (ccbiblestudy.org), Tang Yau-chi, *Tien Dao Bible Commentary: Micah* (天道聖經註釋──彌迦書, Micah 2 notes), https://www.ccbiblestudy.org/Old%20Testament/33Micah/33GT02.htm
+
+[3] 華人基督徒查經資料網站 (ccbiblestudy.org), *Chain Reference Bible Commentary* (串珠聖經註釋, Micah 2 notes), https://www.ccbiblestudy.org/Old%20Testament/33Micah/33GT02.htm
