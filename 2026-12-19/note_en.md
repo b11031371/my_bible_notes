@@ -59,7 +59,7 @@ Land grabbed by oppression ends up with no one to pass it on to.
 
 > They have no message at all, only lies they make up. As long as someone supplies them with wine to drink, they will prophesy according to the crowd's interests, wholly pleasing people and catering to what they want to hear. Another interpretation is that, to please people, the prophet speaks only in optimistic terms of how God satisfies people with material abundance: wine and strong drink, plentiful harvests, sweet wine dripping everywhere. That kind of message would surely be well received too. [2]
 
-"Wine and strong drink" represent God's blessing [3]. Whichever reading is taken, this man is promising good times of plenty; but in verse 10 the LORD has just said, "this is not your rest," and that it will destroy "with utter destruction," so verse 11 calls his words plainly "a lie."
+"Wine and strong drink" represent God's blessing [3]. Whichever reading is taken, this man is promising good times of plenty; but in verse 10 the LORD has just said, "this is not your rest," and that it will destroy "with utter destruction," so verse 11 calls his words plainly "a lie." Words that sound nice aren't always true.
 
 The role of Israel's prophets was to give counsel and warning when the people broke the covenant's obligations (Jer. 28:8–9 also notes that people were cautious of prophets who prophesied peace) [1]. In verse 6 the people tell the true prophets, "Do not prattle," yet in verse 11 the man who only talks about good things "would be the prattler of this people."
 
@@ -69,9 +69,9 @@ Their test for a prophet had become whose words sounded nice.
 
 ## IV. Reflection Question
 
-When someone points out something you did wrong, how do you usually respond? Do you ever want to tell them, "Stop talking"?
+If one friend always warns you about what you're doing wrong, and another often tells you, "It's fine, everything will be great," which one do you like listening to?
 
-People in Micah's day told the prophets, "Do not prattle" (v. 6), yet a man who promised "wine and drink" would be this people's prophet; it sounds like God's blessing, but the passage calls it plainly "a lie" (v. 11) [3].
+In Micah's day the people told the true prophets, "Do not prattle" (v. 6), yet a man who promised "wine and drink" would be this people's prophet; verse 11 calls those pleasant words plainly "a lie." Words that sound nice aren't always true.
 
 ---
 
