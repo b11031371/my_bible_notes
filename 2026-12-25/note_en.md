@@ -31,46 +31,44 @@
 
 ## II. Key Summary
 
-- The true Light gives light to every man coming into the world; the world was made through Him, yet the world did not know Him; He came to His own, and His own did not receive Him (vv. 9–11).
-- As many as received Him, those who believe in His name, He gave the right to become children of God; they were born not of blood, nor of the will of the flesh, nor of the will of man, but of God (vv. 12–13).
-- The Word became flesh and dwelt among us, full of grace and truth; John bore witness of Him; the law was given through Moses, but grace and truth came through Jesus Christ; the only begotten Son, in the bosom of the Father, has declared God (vv. 14–18).
+- The true Light gives light to every man; the world was made through Him but did not know Him, and when He came to His own, His own did not receive Him (vv. 9–11).
+- To as many as received Him, those who believe in His name, He gave the right to become children of God, born of God (vv. 12–13).
+- The Word became flesh and dwelt among us, full of grace and truth; John bore witness of Him, and though no one has seen God at any time, the only begotten Son has declared Him (vv. 14–18).
 
 ---
 
 ## III. Passage Analysis
 
-### His Own Did Not Receive Him, So the Right Went to Those Who Did
+### The Word Became Flesh: Jesus Is God, and Truly Became Man
 
-> "The nation as such rejected Him; individuals in it accepted Him; but not individuals of that nation only. ... They receive in acceptance the right which others lost in rejection." [1]
+> Jesus, the Son of God, is fully divine and also fully human; only in this way could He be the Mediator between God and man and the Savior of all mankind. [1]
 
-"His own" had every reason to receive Him, yet they did not (v. 11); verse 12 sets only one condition, "received Him," "believe in His name," and verse 13 adds that these were born "not of blood."
+John 1:1 says "the Word was God," and verse 14 says this Word "became flesh": the Jesus who came into the world is God Himself, and He truly became man. A mediator stands between two sides to bring them together, and 1 Timothy 2:5 names this Mediator as "the Man Christ Jesus."
 
-The right to become children of God is given to everyone who receives Him, no matter who their family is.
+Because He is God, He can declare God to us (v. 18); because He became man, He can represent us before God.
 
 ---
 
-### The Word Pitched His Tent Among Us
+### The Son of God Became Man So We Could Become God's Children
 
-> "The idea behind this phrase is more literally, dwelt as in a tent among us. From the sense and the context, John connected the coming of Jesus to humanity with God's coming to and living with Israel in the tent of the tabernacle." [2]
+> "The privilege of adoption is entirely owing to Jesus Christ; he gave this power to them that believe on his name... The Son of God became a Son of man, that the sons and daughters of men might become the sons and daughters of God Almighty." [2]
 
-Verse 14 says He "dwelt among us" and right away adds "we beheld His glory"; one commentary also links this line to Exodus 40:34-35, where God's glory came down on the tabernacle [3].
+"Children of God" in verse 12 and "the Word became flesh" in verse 14 belong together: the Son of God first came to us, and that is how we can become children of God. Verse 13 rules out blood, the will of the flesh and the will of man, so neither family background nor effort can earn this.
 
-God's glory once dwelt in the tabernacle; now it dwelt "among us," where people beheld it with their own eyes.
+God gives it, and we receive it by believing in Jesus. That is grace.
 
 ---
 
 ## IV. Reflection Question
 
-If Jesus came to the place where you live today, how would you receive Him?
+Jesus came into the world so that you could become a child of God. This Christmas, how will you receive Him?
 
-The right to become children of God rests on one thing: "as many as received Him … those who believe in His name" (v. 12); such people were born "of God" (v. 13) [1].
+Before people knew God, God came first, and He became man Himself [2]. This is the "grace" John speaks of, and it is what we celebrate at Christmas. To receive Him is to believe in His name (v. 12).
 
 ---
 
 ## References
 
-[1] BibleHub.com, Ellicott's Commentary for English Readers (John 1:12), https://biblehub.com/commentaries/john/1-12.htm
+[1] 華人基督徒查經資料網站 (ccbiblestudy.org), *啟導本聖經註釋* (Chinese study Bible notes, John 1:14), https://www.ccbiblestudy.org/New%20Testament/43John/43GT01.htm
 
-[2] Enduring Word, David Guzik (John 1), https://enduringword.com/bible-commentary/john-1/
-
-[3] 華人基督徒查經資料網站 (Chinese Christian Bible Study), 《聖經精讀本》 (John 1 notes), https://www.ccbiblestudy.org/New%20Testament/43John/43GT01.htm
+[2] Blue Letter Bible, Matthew Henry (Commentary on John 1), https://www.blueletterbible.org/comm/mhc/Jhn/Jhn_001.cfm
