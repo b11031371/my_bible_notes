@@ -47,36 +47,36 @@
 
 ## III. Passage Analysis
 
-### He Is Still Peace When the Enemy Comes
+### Born in Bethlehem, Yet from Everlasting
 
-> "Even when the Assyrian comes into the land, when we are in the greatest distress and danger and have received a sentence of death within ourselves, yet this man may be the peace." [1]
+> This Messiah already existed from the beginning of human history ("from of old") and before the creation of the world ("from everlasting"). He is the eternal Lord. [1]
 
-Verse 5 says "this One shall be peace," and right away it mentions the Assyrian treading in the palaces. The commentary connects this to the days of King Hezekiah, when Sennacherib king of Assyria took the fortified cities of Judah (Isaiah 36:1). For people then, "when the Assyrian comes into our land" was a very real threat.
+Verse 2 says two things about the same person: He will come from the little town of Bethlehem, yet His goings forth are "from everlasting." Later, when Herod asked where the Christ was to be born, the chief priests and scribes quoted this very prophecy (Matthew 2:4-6).
 
-Micah ties peace to a Ruler, so when the enemy comes, peace is still there.
+For everyone else, life begins at birth. Jesus already existed before He was born in Bethlehem, because He is God. His birth there was God Himself becoming man and coming to be with us.
 
 ---
 
-### Why Are Horses and Cities Removed Along with Idols?
+### He Himself Is Our Peace
 
-> Israel had deep confidence in its horse-drawn chariots and fortified cities, and this threatened Israel's covenant relationship with God, because that relationship is rooted in faith. [2]
+> "Christ is our peace as a priest, making atonement for sin, and reconciling us to God; and he is our peace as a king, conquering our enemies and commanding down disquieting fears and passions." [2]
 
-Horses and cities look like ordinary national defense, yet verses 10–14 list them together with sorceries and idols. God had already told Israel's king not to multiply horses for himself (Deuteronomy 17:16).
+Verse 5 says "this One shall be peace": the peace is the Ruler Himself. Ephesians 2:14-16 says the same of Jesus: "He Himself is our peace," and He reconciles us to God through the cross.
 
-The issue is where trust is placed: Israel's deep confidence in chariots and cities threatened its relationship with God.
+The peace people need most is peace with God, and this eternal King came to bring it about Himself.
 
 ---
 
 ## IV. Reflection Question
 
-If you had to face something scary tomorrow, what would you do tonight to find peace?
+What is troubling your peace the most right now? If Jesus Himself is your peace, how would you talk to Him about it?
 
-When the Assyrian comes into the land, Micah points to the Ruler: "this One shall be peace," and "He shall deliver us" (vv. 5–6). Horses and cities will be cut off (vv. 10–11), but the flock He feeds "shall abide" (v. 4).
+Jesus has reconciled us to God through the cross, so we can come to Him freely. Even while the trouble is still there, He is still our peace [2].
 
 ---
 
 ## References
 
-[1] Blue Letter Bible, Matthew Henry (Commentary on Micah 5), https://www.blueletterbible.org/comm/mhc/Mic/Mic_005.cfm
+[1] 華人基督徒查經資料網站 (ccbiblestudy.org), *啟導本彌迦書註釋* (Chinese study Bible notes on Micah 5:2; English translation ours), https://www.ccbiblestudy.org/Old%20Testament/33Micah/33GT05.htm
 
-[2] 華人基督徒查經資料網站 (ccbiblestudy.org), *丁道爾聖經注釋* (Tyndale commentary in Chinese, Micah 5:10-11; English translation ours), https://www.ccbiblestudy.org/Old%20Testament/33Micah/33GT05.htm
+[2] Blue Letter Bible, Matthew Henry (Commentary on Micah 5), https://www.blueletterbible.org/comm/mhc/Mic/Mic_005.cfm
